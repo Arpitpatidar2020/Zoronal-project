@@ -20,6 +20,10 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Routes
+app.get('/', (req, res) => {
+  res.send('Review&RATE API is running...');
+});
+
 app.use('/api/companies', companyRoutes);
 app.use('/api/reviews', reviewRoutes);
 
